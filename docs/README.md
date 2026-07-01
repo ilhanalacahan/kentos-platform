@@ -1,0 +1,34 @@
+# Documentation
+
+Longer-form documentation for Kentos lives here. Start with the
+top-level guides:
+
+- **[`../AGENTS.md`](../AGENTS.md)** — whole-system architecture: how the shared
+  contracts (`@kentos/shared`), the React frontend, the NestJS backend, and the
+  Expo mobile app fit together, plus build/run/config and conventions.
+- **[`../DESIGN.md`](../DESIGN.md)** — the frontend design-system contract:
+  tokens, colors, layout, and component standards (paths there are relative to
+  `frontend/`).
+- **[`modules.md`](./modules.md)** — feature modules: the
+  `/api/<module>/<resource>` convention and how to add a module across
+  `shared`, the backend, and the clients.
+- **[`auth.md`](./auth.md)** — local authentication (username/password → JWT),
+  refresh-token rotation, RBAC (users/roles/permissions), and the guards.
+- **[`lookups.md`](./lookups.md)** — the generic key/value reference-data system
+  (`/api/lookups`) and the reusable **`LookupSelect`** component (web + mobile):
+  data model, API, permissions, usage, and recipes.
+- **[`hr-pdks.md`](./hr-pdks.md)** — the HR / PDKS subsystem: personel, vardiya,
+  geofence giriş/çıkış, kartlı geçiş, and the Türkiye payroll engine.
+- **[`veritabani-sozlugu.md`](./veritabani-sozlugu.md)** — the database naming
+  convention: the schema-per-module map + Turkish table/column glossary (physical
+  DB names are Turkish; the code/API layer stays English).
+
+## Planned documents
+
+As the backend grows, this directory will collect:
+
+- API reference (endpoints, request/response shapes).
+- Database schema and migrations.
+- Deployment / operations notes.
+
+Add new docs as Markdown files in this folder and link them from here.

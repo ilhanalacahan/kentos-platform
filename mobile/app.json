@@ -1,0 +1,76 @@
+{
+  "expo": {
+    "name": "Kentos",
+    "slug": "kentos-mobile",
+    "scheme": "kentos",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Giriş/çıkış yapabilmek için konumunuz kullanılır."
+      },
+      "bundleIdentifier": "com.anonymous.kentosmobile"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.CAMERA",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION"
+      ],
+      "config": {
+        "googleMaps": {
+          "apiKey": "REPLACE_WITH_ANDROID_GOOGLE_MAPS_API_KEY"
+        }
+      },
+      "package": "com.anonymous.kentosmobile"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "usesCleartextTraffic": true
+          }
+        }
+      ],
+      "expo-font",
+      "expo-splash-screen",
+      "expo-image",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Ürün ve kategori görsellerini eklemek için fotoğraflarınıza erişim izni verin.",
+          "cameraPermission": "Ürün ve kategori görselleri çekmek için kamera erişimine izin verin."
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Stok sayımında barkod taramak için kamera erişimine izin verin."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Giriş/çıkış yapabilmek için konumunuz kullanılır."
+        }
+      ],
+      "@react-native-community/datetimepicker"
+    ]
+  }
+}
